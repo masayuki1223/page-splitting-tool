@@ -1,6 +1,8 @@
-solit.exeについて
+☆split.exeについて
 
-config.jsonと処理したいjpgを同じフォルダに置いて起動すると、新しいフォルダに二つに分割した画像を生成します。そういうツールです。本をスキャンしたけど2ページ一緒になってめんどくさいときに使います。
+まずsplit.pyをダウンロードしてターミナルから"pyinstaller --onefile --noconsole split.py"を実行し、split.exeを生成してください。pyinstallerが必要です。無い場合はターミナルで"pip install pyinstaller"。
+
+config.jsonと処理したいjpgを同じフォルダに置いてsplit.exeを実行すると、新しいフォルダに二つに分割した画像を生成します。本をスキャンしたけど2ページ一緒になってめんどくさいときに使います。
 config.jsonでいろいろ設定できます。
 
 本の開き方向と、スキャン方式を事前に設定することで、リネームの順番を変更できます。
