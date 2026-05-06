@@ -1,0 +1,7 @@
+{
+    "reading_direction": "right",
+    "scan_mode": "booklet",
+    "booklet_order": "reverse",
+    "page_orientation": "↑",
+    "output_folder": "output"
+}
